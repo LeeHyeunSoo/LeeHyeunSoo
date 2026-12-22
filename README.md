@@ -1,8 +1,3 @@
-# 안녕하세요, 이현수입니다 👋
-
-**사용자의 흐름과 운영 환경까지 고민하는 [백엔드 / 풀스택] 개발자입니다.**
-실시간 알림(SSE), WebSocket 연동, 이벤트 도메인 설계를 팀 프로젝트에서 구현했습니다.
-
 ## 🛠 Tech Stack
 **Backend**
 ![Java](https://img.shields.io/badge/Java-007396?style=flat-square)
