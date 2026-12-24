@@ -1,4 +1,4 @@
-## 🛠 Tech Stack
+## Tech Stack
 **Backend**
 ![Java](https://img.shields.io/badge/Java-007396?style=flat-square)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
@@ -10,7 +10,7 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
-## 📌 Projects
+## Projects
 
 ### [OnCare](https://github.com/LeeHyeunSoo/be19-final-A-Team) | 방문 요양 고객관리 ERP
 `2025.12 ~ 2026.01` · `6인 팀` · `풀스택`
@@ -30,6 +30,5 @@
 - 조회는 MyBatis, 등록·수정·삭제는 JPA로 분리한 CQRS 구조 적용
 - SNS 기능 테스트 케이스 작성
 
-## 📫 Contact
-- Email: [공개할 이메일]
-- Blog / Portfolio: [링크, 없으면 삭제]
+## Contact
+- Email: dlgustn4125@gmail.com
